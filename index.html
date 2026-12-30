@@ -11,19 +11,24 @@
 
     <h2>My First Login Page</h2>
 
-    <p>This is my first project using GitHub.</p>
+    <form onsubmit="event.preventDefault();login();">
+        
+        <p>This is my first project using GitHub.</p>
 
-    <label>Username:</label>
-    <input type="text" placeholder="Enter username">
+        <label>Username:</label>
+        <input type="text" id="username" placeholder="Enter username">
 
-    <br><br>
+        <br><br>
 
-    <label>Password:</label>
-    <input type="password" placeholder="Enter password">
+        <label>Password:</label>
+        <input type="password" id="password" placeholder="Enter password">
 
-    <br><br>
+        <br><br>
 
-    <button>Login</button>
+        <button>Login</button>
+    </form>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
